@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BAUST Lost &amp; Found — User Guide</title>
+  <style>
+    :root { color-scheme: light; --ink: #182337; --muted: #5c6b82; --line: #dbe3ee; --blue: #185fa8; --pale: #eef5fc; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f3f6fa; color: var(--ink); font: 15px/1.6 "Segoe UI", Arial, sans-serif; }
+    .page { max-width: 980px; margin: 28px auto; background: white; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+    header { padding: 34px 42px; background: var(--pale); border-bottom: 1px solid var(--line); }
+    .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+    .mark { width: 46px; height: 46px; display: grid; place-items: center; border-radius: 12px; background: var(--blue); color: white; font-weight: 800; font-size: 18px; }
+    h1 { margin: 0; font-size: 30px; line-height: 1.2; }
+    header p { margin: 8px 0 0; color: var(--muted); }
+    main { padding: 30px 42px 40px; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+    nav a { color: var(--blue); text-decoration: none; padding: 5px 9px; border-radius: 6px; background: #f5f8fc; }
+    h2 { margin: 30px 0 10px; font-size: 22px; }
+    h3 { margin: 20px 0 6px; font-size: 17px; }
+    p { margin: 8px 0; }
+    ul, ol { margin: 8px 0 14px; padding-left: 24px; }
+    li { margin: 4px 0; }
+    code { background: #eef2f7; padding: 2px 5px; border-radius: 4px; font-family: Consolas, monospace; }
+    .note { padding: 13px 16px; margin: 14px 0; background: #fff8e8; border-left: 4px solid #d49516; border-radius: 4px; }
+    .privacy { background: #eef8f3; border-left-color: #27835b; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0 18px; }
+    th, td { text-align: left; vertical-align: top; border: 1px solid var(--line); padding: 9px 11px; }
+    th { background: #f5f8fc; }
+    footer { padding: 18px 42px; color: var(--muted); border-top: 1px solid var(--line); font-size: 13px; }
+    @media (max-width: 700px) { .page { margin: 0; border: 0; border-radius: 0; } header, main, footer { padding-left: 22px; padding-right: 22px; } }
+    @media print {
+      @page { size: A4; margin: 16mm; }
+      body { background: white; font-size: 10.5pt; }
+      .page { max-width: none; margin: 0; border: 0; }
+      nav { display: none; }
+      header { padding: 0 0 18px; background: white; }
+      main { padding: 0; }
+      h2 { break-after: avoid; }
+      table, .note { break-inside: avoid; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand"><div class="mark">LF</div><div><h1>BAUST Lost &amp; Found</h1><p>Desktop User Guide · Version 1.1.0</p></div></div>
+      <p>An offline central desk application for recording lost and found items, verifying claimants, and completing item handovers on one Windows computer.</p>
+    </header>
+    <main>
+      <nav aria-label="Guide sections">
+        <a href="#install">Installation</a><a href="#start">First launch</a><a href="#guest">Guest requests</a><a href="#items">Items</a><a href="#matching">Matching</a><a href="#claims">Claims</a><a href="#archive">Archive</a><a href="#reports">Reports</a><a href="#settings">Settings</a><a href="#security">Security</a><a href="#trouble">Troubleshooting</a>
+      </nav>
+
+      <section id="install">
+        <h2>1. Installation</h2>
+        <ol>
+          <li>Use a 64-bit Windows 10 or Windows 11 computer.</li>
+          <li>Open <code>BAUST Lost &amp; Found Setup 1.1.0.exe</code> from the <code>release</code> folder.</li>
+          <li>Follow the installer. You may keep the default folder or choose another installation directory.</li>
+          <li>Finish setup and open <strong>BAUST Lost &amp; Found</strong> from the desktop or Start menu.</li>
+        </ol>
+        <p>No internet connection is required for normal use. The first launch starts with empty records; sample data is optional.</p>
+      </section>
+
+      <section id="start">
+        <h2>2. First launch and daily sign-in</h2>
+        <ol>
+          <li>Create an administrator PIN containing <strong>4 to 6 digits</strong>.</li>
+          <li>Enter the PIN whenever the application starts or is unlocked.</li>
+          <li>Use <strong>Lock Application</strong> in the sidebar before leaving the desk.</li>
+        </ol>
+        <p>The Dashboard shows open lost and found items, pending claims, completed returns, archived items, archive reminders, and recent activity.</p>
+        <p>Select <strong>Continue as Guest</strong> when you only need to submit a lost or found request. Guest access does not require the administrator PIN.</p>
+      </section>
+
+      <section id="guest">
+        <h2>3. Guest request submissions and review</h2>
+        <h3>Submit a request as a guest</h3>
+        <ol>
+          <li>On the sign-in screen, select <strong>Continue as Guest</strong>.</li>
+          <li>Choose <strong>Report Lost Item</strong> or <strong>Report Found Item</strong>.</li>
+          <li>Enter the item details, campus location, date, description, and required reporter or finder name and phone number. Email is optional.</li>
+          <li>Attach up to three item photos if available, then select <strong>Submit Request</strong>.</li>
+          <li>Keep the displayed request number, such as <code>RQ-2026-0001</code>, for follow-up at the desk.</li>
+        </ol>
+        <p>Guest mode cannot view existing desk records or use item editing, matching, claims, approval, deletion, reports, backups, or settings.</p>
+        <h3>Review a request as administrator</h3>
+        <ol>
+          <li>Unlock with the administrator PIN and open <strong>Guest Requests</strong>. Pending requests also appear as a Dashboard alert.</li>
+          <li>Select <strong>View</strong> to inspect the details, contact information, and photos.</li>
+          <li>Select <strong>Approve</strong> to create a normal active item record. Request photos are transferred to the item, and the request keeps a link to the new item number.</li>
+          <li>Select <strong>Reject</strong> to keep the request history without adding an item. The request remains visible with its review status and notes.</li>
+        </ol>
+        <div class="note"><strong>Review before approval:</strong> approving a guest request creates an active item immediately. Verify the details and photos before selecting Approve.</div>
+      </section>
+
+      <section id="items">
+        <h2>4. Recording and managing items</h2>
+        <h3>Add a found item</h3>
+        <ol>
+          <li>Select <strong>Add Found Item</strong>.</li>
+          <li>Enter the title, category, campus location, date found, description, finder name, and finder phone. Finder email is optional.</li>
+          <li>Attach up to three clear photos, if available.</li>
+          <li>Select <strong>Save Item</strong>. The application assigns an ID such as <code>LF-2026-0001</code>.</li>
+        </ol>
+        <h3>Add a lost item</h3>
+        <p>Use <strong>Add Lost Item</strong> and provide the missing item details plus the reporter’s required contact information.</p>
+        <h3>Find, view, edit, or delete</h3>
+        <ul>
+          <li>Open <strong>Items</strong> and use Search, Type, Category, Location, and Status filters.</li>
+          <li>Select <strong>View</strong> for full details and photos.</li>
+          <li>Select <strong>Edit</strong> to correct details or replace photos.</li>
+          <li>Deletion asks for confirmation. Archived records are managed separately and are not deleted by archiving.</li>
+        </ul>
+      </section>
+
+      <section id="matching">
+        <h2>5. Comparing and matching records</h2>
+        <ol>
+          <li>Open <strong>Matching</strong>.</li>
+          <li>Compare descriptions, dates, locations, identifying marks, and photos.</li>
+          <li>Select one open lost record and one open found record.</li>
+          <li>Select <strong>Link Match</strong>. The link appears on both records.</li>
+          <li>Use <strong>Unlink</strong> if staff determine that the records do not belong together.</li>
+        </ol>
+        <p>Matching is manual. The application does not automatically decide that two items are the same.</p>
+      </section>
+
+      <section id="claims">
+        <h2>6. Claim verification and handover</h2>
+        <h3>Create a claim</h3>
+        <ol>
+          <li>Open <strong>Claims</strong> and select <strong>New Claim</strong>.</li>
+          <li>Choose the found item and enter the claimant’s name, required phone, optional email, and ownership proof.</li>
+          <li>Ask about private details such as contents, serial numbers, marks, or other identifying features.</li>
+          <li>Attach a clear claimant ID photo. New claims cannot be saved without it.</li>
+          <li>Add initial staff notes if needed and select <strong>Create Claim</strong>.</li>
+        </ol>
+        <p>More than one pending claim may be recorded for the same item.</p>
+        <h3>Review a claim</h3>
+        <ul>
+          <li><strong>Pending:</strong> compare the ownership proof with the item and ID.</li>
+          <li><strong>Approve:</strong> all other pending claims for that item are rejected automatically, and their ID photos are deleted.</li>
+          <li><strong>Reject:</strong> the ID photo is permanently deleted. Staff notes and the claim history remain.</li>
+          <li><strong>Return to Pending:</strong> available for an approved claim before handover.</li>
+        </ul>
+        <h3>Complete handover</h3>
+        <ol>
+          <li>Open the approved claim.</li>
+          <li>Select <strong>Complete Handover</strong>.</li>
+          <li>Enter the staff member’s name and handover notes.</li>
+          <li>Confirm the handover. The found item becomes Returned. If it is linked to a lost record, that record also becomes Returned.</li>
+        </ol>
+        <div class="note privacy"><strong>ID photo retention:</strong> rejected or unsuccessful claims have their ID photos deleted. Pending and approved claims may retain them temporarily. Only a verified, completed handover retains the claimant ID photo.</div>
+      </section>
+
+      <section id="archive">
+        <h2>7. Automatic archive and reminders</h2>
+        <p>Eligible open records are archived automatically after 30 days. The Dashboard reminds staff seven days before a record becomes eligible.</p>
+        <ul>
+          <li>Matched records are not archived.</li>
+          <li>Found items with pending or approved claims are not archived.</li>
+          <li>Returned and already archived records are not changed.</li>
+          <li>Open <strong>Archive</strong> to search archived records.</li>
+          <li>Select <strong>Restore</strong> to return an archived record to open status without deleting its history.</li>
+        </ul>
+      </section>
+
+      <section id="reports">
+        <h2>8. Reports and exports</h2>
+        <p>Open <strong>Reports</strong> to view all-time and current-month summaries of items, claims, returns, and categories.</p>
+        <table>
+          <thead><tr><th>Action</th><th>Result</th></tr></thead>
+          <tbody>
+            <tr><td>Print Report</td><td>Opens the browser print layout. Choose a printer or Save as PDF.</td></tr>
+            <tr><td>Export PDF</td><td>Creates a formatted PDF report directly after you choose a save location.</td></tr>
+            <tr><td>Export JSON</td><td>Saves structured item, claim, and guest request records for analysis or record keeping.</td></tr>
+          </tbody>
+        </table>
+        <p>JSON exports do not include claimant ID photo file paths. They include only a flag showing whether a photo is retained.</p>
+      </section>
+
+      <section id="settings">
+        <h2>9. Settings, backups, demo data, and reset</h2>
+        <h3>Categories and locations</h3>
+        <p>In <strong>Settings</strong>, add, rename, or remove categories and campus locations. A category or location that is used by an item or pending guest request cannot be removed until those records are changed, deleted, or reviewed.</p>
+        <h3>Backups</h3>
+        <ul>
+          <li>Automatic backups run daily when the application is running. Seven recent automatic backups are retained.</li>
+          <li>Use <strong>Create Manual Backup</strong> before reinstalling, moving, or making major changes. Manual backups are retained until removed.</li>
+          <li><strong>Open Backup Folder</strong> opens the local backup directory.</li>
+          <li><strong>Restore</strong> replaces current records and photos after creating a safety backup.</li>
+          <li><strong>Restore External Backup</strong> lets you select a backup folder moved from another computer.</li>
+        </ul>
+        <h3>Demo data</h3>
+        <p>Use <strong>Load Demo Data</strong> for practice or presentation. Sample records are clearly marked. <strong>Remove Demo Data</strong> deletes only sample items and claims and preserves real records.</p>
+        <h3>Reset all data</h3>
+        <p>Reset removes all items, claims, guest requests, photos, custom categories, and custom locations after creating a safety backup. The administrator PIN is kept. Type <code>RESET</code> and enter the correct PIN to confirm.</p>
+        <h3>Change PIN</h3>
+        <p>In <strong>Settings → Security</strong>, enter the current PIN, then enter and confirm a new 4–6 digit PIN.</p>
+      </section>
+
+      <section id="security">
+        <h2>10. Data location and security</h2>
+        <p>Records, images, security data, and backups are stored locally in:</p>
+        <p><code>%APPDATA%\BAUST Lost &amp; Found\data</code></p>
+        <p>The backup folder is inside <code>data\backups</code>.</p>
+        <div class="note"><strong>Important:</strong> the administrator PIN protects the interface, but it is not full-disk encryption. Anyone with direct access to the Windows files may be able to read local data. Keep the computer account secured, lock Windows when unattended, and store backups in a safe location.</div>
+        <p>Uninstalling the application does not necessarily remove local records. Delete the data folder only after confirming that a usable backup exists and the records are no longer required.</p>
+      </section>
+
+      <section id="trouble">
+        <h2>11. Troubleshooting</h2>
+        <table>
+          <thead><tr><th>Problem</th><th>What to do</th></tr></thead>
+          <tbody>
+            <tr><td>Cannot unlock</td><td>Re-enter the 4–6 digit administrator PIN. There is no PIN recovery bypass. Restore a backup only if you have another authorized recovery plan.</td></tr>
+            <tr><td>Guest request was submitted</td><td>Keep the RQ request number. An administrator must review it in Guest Requests before it becomes an active item.</td></tr>
+            <tr><td>Cannot save a claim</td><td>Choose a found item that is open or awaiting a claim, complete all required fields, and attach an ID photo.</td></tr>
+            <tr><td>Cannot delete a category or location</td><td>Find item records using it and assign them to another category or location first.</td></tr>
+            <tr><td>Item is not archiving</td><td>Check whether it is matched, returned, already archived, or has a pending or approved claim.</td></tr>
+            <tr><td>PDF or JSON export does not appear</td><td>Choose a writable folder such as Documents and confirm the save dialog.</td></tr>
+            <tr><td>Application does not open</td><td>Make sure no other instance is running, restart Windows, and reinstall if necessary. Existing local data is normally kept.</td></tr>
+            <tr><td>Records are missing after a change</td><td>Open Settings → Backup &amp; Data and inspect recent backups. Restoring creates a safety backup first.</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+    <footer>BAUST Lost &amp; Found · Offline desktop desk application · Keep this guide with the installer and your backup records.</footer>
+  </div>
+</body>
+</html>

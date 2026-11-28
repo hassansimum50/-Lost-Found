@@ -1,0 +1,57 @@
+{
+  "name": "baust-lost-and-found",
+  "version": "1.1.0",
+  "description": "Offline Lost & Found desk application for BAUST",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.js",
+    "dist": "electron-builder --win nsis",
+    "dist:portable": "electron-builder --win portable"
+  },
+  "author": "BAUST Project 2100",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.0.0",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.2"
+  },
+  "build": {
+    "appId": "com.baust.lostandfound",
+    "productName": "BAUST Lost & Found",
+    "directories": {
+      "output": "release"
+    },
+    "electronDist": "node_modules/electron/dist",
+    "files": [
+      "electron/**/*",
+      "renderer/**/*",
+      "package.json"
+    ],
+    "extraMetadata": {
+      "main": "electron/main.js"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "BAUST Lost & Found"
+    }
+  },
+  "allowScripts": {
+    "electron@45.5.0": true
+  }
+}
