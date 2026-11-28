@@ -8,8 +8,9 @@ Download the latest installer, source archive, and user guide from the [GitHub R
 
 - **Version:** 1.1.0
 - **Platform:** Windows 10 or Windows 11, 64-bit
-- **Installer:** `BAUST Lost & Found Setup 1.1.0.exe`
-- **User guide:** `BAUST Lost & Found User Guide 1.1.0.html`
+- **Installer:** `BAUST-Lost-Found-Setup-1.1.0.exe`
+- **Source:** `BAUST-Lost-Found-Source-1.1.0.zip`
+- **User guide:** `BAUST-Lost-Found-User-Guide-1.1.0.html`
 
 The installer is not code-signed because no signing certificate is configured. Windows SmartScreen may display a warning for an unsigned application.
 
